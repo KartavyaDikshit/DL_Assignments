@@ -1,0 +1,15 @@
+Exercise 2: Convolutional Neural Network
+Work Instructions
+Implement the assignments detailed in "Description.pdf".Submit your solution in person during the exercise and upload your solution to StudOn.
+
+Please upload your submission using the dispatcher "dispatch.py" (provided with Ex. 0).  The dispatcher checks all files for completeness and zips the files you need for the upload. Try 
+
+python3 dispatch.py --help
+
+to check out the manual. For dispatching your code located in ./src run e.g.
+
+python3 dispatch.py -i ./src -o submission.zip
+
+and upload the .zip files to StudOn. If you do not submit your files in this format your submission is not valid. 
+
+We have improved the dispatcher and fixed some bugs. Please use the new version below.

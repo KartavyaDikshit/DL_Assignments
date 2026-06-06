@@ -1,0 +1,15 @@
+Exercise 0: Numpy
+Work Instructions
+Implement the assignments detailed in "Description.pdf". Information about the exercises in general can be found in the slides. Make sure you attend your exercise in this week as we will explain and present how the exercise is being conducted. Make sure you have a look into the "organisational concept"
+
+Please upload your submission using the dispatcher "dispatch.py".  The dispatcher checks all files for completeness and zips the files you need for the upload. Try 
+
+python3 dispatch.py --help
+
+to check out the manual. For dispatching your code located in ./src run e.g.
+
+python3 dispatch.py -i ./src -o submission.zip
+
+and upload the .zip files to StudOn. If you do not submit your files in this format your submission is not valid and you get no bonus!
+
+Notice! To complete the exercise and to get the bonus, you still need to present your code to a tutor in the exercise.  
